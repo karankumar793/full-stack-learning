@@ -1,0 +1,16 @@
+.project-container{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card{
+  width: 250px;
+  padding: 20px;
+  border: 2px solid black;
+}
+.card:hover{
+  color: blue;
+  background-color: greenyellow;
+  
+}
