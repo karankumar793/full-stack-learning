@@ -1,0 +1,14 @@
+nav {
+  display: flex;
+  gap: 20px;
+  position: sticky;
+  top: 0px;
+  background-color:yellow;
+  padding: 15px;
+}
+nav a {
+  text-decoration: none;
+}
+nav a:hover{
+  color: red;
+}
