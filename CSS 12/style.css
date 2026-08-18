@@ -1,0 +1,14 @@
+h1 {
+  text-align: center;
+}
+.card {
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 5px 5px 15px gray;
+  transition: 0.3s;
+  background:linear-gradient(to left, yellow, red);
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+}
