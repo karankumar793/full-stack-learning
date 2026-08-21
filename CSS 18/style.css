@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+h1 {
+  text-align: center;
+  text-shadow: 5px 5px 15px grey;
+  border: 2px solid black;
+  display: block;
+  width: fit-content;
+  margin: auto;
+  padding: 10px 20px;
+}
+.card {
+  width: 300px;
+  padding: 20px;
+  margin: 50px auto;
+  border-radius: 15px;
+  background-color: white;
+  box-shadow: 5px 5px 15px grey;
+  transition: 0.3s;
+}
+.card:hover {
+  box-shadow: 10px 10px 25px grey;
+  transform: translateY(-10px);
+  background-color: yellow;
+}
+button:hover {
+  color: red;
+  background-color: purple;
+}
+button {
+  border-radius: 5px;
+  background-color: aqua;
+  transition: 0.3s;
+}
+p {
+  color: blue;
+}
+h2 {
+  color: violet;
+}
+h1 {
+}

@@ -1,0 +1,15 @@
+  h1{
+  text-align: center;
+}
+.card{
+  width: 300px;
+  margin: auto;
+}
+.card img {
+  filter: grayscale(100%);
+  width: 100%;
+  transition: 0.5s;
+}
+.card img:hover{
+  filter: grayscale(0%) brightness(150%);
+}

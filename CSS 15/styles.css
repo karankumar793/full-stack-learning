@@ -1,0 +1,40 @@
+h1{
+  text-align: center;
+}
+
+.container{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.box{
+  width: 150px;
+  height: 150px;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+transition: 0.5s;
+}
+.box1{
+  background-color: red;
+  
+  
+}
+.box2{
+  background-color: blue;
+   
+
+}
+.box3{
+  background-color: green;
+  
+}
+.box1:hover{
+  opacity: 0.5;
+}
+.box2:hover{
+  visibility: hidden;
+}
+.box3:hover{
+  display: none;
+}
