@@ -1,0 +1,14 @@
+h1::before {
+  content: "\2606";
+  margin-right: 10px;
+  
+}
+h1::after{
+  content: "";
+  margin-left: 10px;
+  display: block;
+  width: 600px;
+  height: 3px;
+  background-color: blue;
+  margin: 10px auto;
+}

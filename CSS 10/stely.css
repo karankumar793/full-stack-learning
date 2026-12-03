@@ -1,0 +1,15 @@
+.box{
+  width: 100px;
+  padding: 20px;
+  background-color: orange;
+  animation: moveBox 2s infinite;
+
+}
+@keyframes moveBox{
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(200px);
+  }
+}

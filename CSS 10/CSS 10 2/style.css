@@ -1,0 +1,21 @@
+.box{
+  width: 100px;
+  padding: 20px;
+  background-color: orange;
+    animation-name: moveandcolor;
+  animation-duration: 2s;
+  animation-iteration-count:4;
+  animation-direction: alternate;
+  animation-delay: 1s;
+
+}
+@keyframes moveandcolor{
+  from {
+    transform: translateX(0);
+    background-color: orange;
+  }
+  to {
+    transform: translateX(200px);
+    background-color:blue;
+  }
+}
